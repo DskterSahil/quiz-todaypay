@@ -33,7 +33,7 @@ Users can answer one question at a time, review results at the end, and retry qu
 ### 1. Clone the repo
 ```bash
 git clone https://github.com/DskterSahil/quiz-todaypay.git
-
+cd quiz_app
 ````
 
 ### 2. Install dependencies
@@ -61,7 +61,7 @@ npm run build
 ## 📂 Project Structure
 
 ```
-react-quiz-app/
+quiz_app/
 │── public/              # Static assets
 │── src/
 │   ├── components/
@@ -92,31 +92,4 @@ if (!data.results || data.results.length === 0) {
 * Users cannot click "Next" until they choose an option.
 * After finishing, all questions and answers are displayed for review.
 
----
 
-## 📸 Screenshots (Optional)
-
-*Add screenshots here after running the app.*
-
----
-
-## 🔮 Future Improvements
-
-* Add difficulty & category selection on Intro screen
-* Add progress bar (`Question X of Y`)
-* Save user scores to local storage
-* Dark mode toggle 🌙
-
----
-
-## 👨‍💻 Author
-
-Developed with ❤️ using React.
-Feel free to fork, improve, and submit PRs!
-
-```
-
----
-
-👉 Do you want me to also add a **GIF demo** section in the README (with a small screen recording of your quiz app in action)? It makes the repo look really cool.
-```
