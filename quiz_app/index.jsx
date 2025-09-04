@@ -110,6 +110,9 @@ React.useEffect(() => {
         setQuizData(quizStats)
         setSelectedAnswers({})
         setScore(0)
+       window.location.reload()
+
+
     }
   return (
     <QuizContext.Provider value={
