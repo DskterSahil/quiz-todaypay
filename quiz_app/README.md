@@ -32,8 +32,8 @@ Users can answer one question at a time, review results at the end, and retry qu
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/dsktersahil/react-quiz-app.git
-cd react-quiz-app
+git clone https://github.com/DskterSahil/quiz-todaypay.git
+
 ````
 
 ### 2. Install dependencies
