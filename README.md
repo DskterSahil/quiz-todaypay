@@ -4,14 +4,13 @@
 # 🎯 Quiz App - TodayPay Assessment
 
 A fun and interactive **Quiz Application** built with **React** that fetches trivia questions from the [Open Trivia Database API](https://opentdb.com/).  
-Users can answer one question at a time, review results at the end, and retry quizzes if fetching fails.
+Users can answer one question at a time, review results at the end.
 
 ---
 
 ## ✨ Features
 
 - 📡 Fetches quiz questions from **Open Trivia Database API**  
-- 🔄 **Retry mechanism** if fetching fails or returns empty questions  
 - 👉 Displays **one question at a time** with "Next / Finish" navigation  
 - ✅ User **must select an option** before proceeding  
 - 📊 At the end, shows **all questions, correct/incorrect answers, and score**  
@@ -88,7 +87,7 @@ if (!data.results || data.results.length === 0) {
 }
 ```
 
-* If fetch fails, the app retries up to 3 times with a delay.
+
 * Users cannot click "Next" until they choose an option.
 * After finishing, all questions and answers are displayed for review.
 

@@ -27,9 +27,9 @@ function App() {
       return array;
     }
 
-  // Fetch quiz data when quiz starts and added retry logic
+  // Fetch quiz data when quiz starts 
 React.useEffect(() => {
-  async function fetchQuizData(retries = 3, delay = 2000) {
+  async function fetchQuizData() {
     try {
       const res = await fetch(
         "https://opentdb.com/api.php?amount=5&category=12&difficulty=easy&type=multiple"
@@ -38,7 +38,6 @@ React.useEffect(() => {
 
       const data = await res.json();
 
-      // 🔑 Retry if API returned no results
       if (!data.results || data.results.length === 0) {
         throw new Error("No questions returned from API");
       }
@@ -56,26 +55,18 @@ React.useEffect(() => {
         }),
       }));
     } catch (error) {
-      console.error(`Fetch failed (retries left: ${retries}):`, error);
+      console.error("Fetch failed:", error);
 
-      if (retries > 0) {
-        setTimeout(() => {
-          fetchQuizData(retries - 1, delay); // retry after delay
-        }, delay);
-      } else {
-        console.error("All retries failed. Could not fetch quiz data.");
-        // 🔑 Optional: set error flag in state so UI can show a message
-        setQuizData((prevData) => ({
-          ...prevData,
-          questionDetails: [],
-          
-        }));
-      }
+      setQuizData((prevData) => ({
+        ...prevData,
+        questionDetails: [],
+      }));
     }
   }
 
   fetchQuizData();
-}, [quizStarted]);
+}, []);
+
 
 
 
